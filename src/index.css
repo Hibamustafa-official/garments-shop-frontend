@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="dark"] {
+  --bg-app: #090f1d;
+  --bg-sidebar: #070c18;
+  --bg-card: #121b2e;
+  --bg-elevated: #18233a;
+  --border-subtle: #1e2d4a;
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --accent-primary: #2f80ed;
+  --accent-hover: #2563eb;
+}
+
+[data-theme="light"] {
+  --bg-app: #f4f6fa;
+  --bg-sidebar: #ffffff;
+  --bg-card: #ffffff;
+  --bg-elevated: #eef2f7;
+  --border-subtle: #dde3ee;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --accent-primary: #2563eb;
+  --accent-hover: #1d4ed8;
+}
+
+body {
+  background-color: var(--bg-app);
+  color: var(--text-primary);
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #receipt-80mm,
+  #receipt-80mm * {
+    visibility: visible;
+  }
+  #receipt-80mm {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 80mm;
+  }
+}
